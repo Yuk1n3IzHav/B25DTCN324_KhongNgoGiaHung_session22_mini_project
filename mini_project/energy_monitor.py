@@ -259,5 +259,6 @@ def main():
 
         else:
             print("[Lỗi] Lựa chọn không hợp lệ!")
-
-main()
+            
+if __name__ == "__main__":
+    main()
